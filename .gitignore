@@ -4,8 +4,11 @@ __pycache__/
 .venv/
 venv/
 
-# 本地数据库（由 01_load.py 重新生成，不入库）
-data/lit_search.sqlite
+# 本地数据库 / 原始大数据文件（均由脚本重新生成，不入库）
+data/*.sqlite
+data/real/*.parquet
+data/real/*.pkl
+simulated_archive/data/*.sqlite
 
 # 环境变量 / 编辑器
 .env

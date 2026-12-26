@@ -1,0 +1,30 @@
+{
+  "threads": {
+    "sqa": 127428,
+    "pf": 131507
+  },
+  "s2_link_clicks": {
+    "sqa": 24288,
+    "pf": 181850
+  },
+  "section_expansions": 225921,
+  "threads_with_s2_clicks": {
+    "sqa": 5854,
+    "pf": 47892
+  },
+  "threads_with_section_expansions": 33395,
+  "earliest_link_click": {
+    "sqa": "2025-07-02",
+    "pf": "2025-03-26"
+  },
+  "earliest_section_expansion": "2025-06-02",
+  "earliest_thread": {
+    "sqa": "2025-02-25",
+    "pf": "2025-03-19"
+  },
+  "corpus_ids": {
+    "sqa": 2066393,
+    "pf": 3853977
+  },
+  "titles": 500255
+}

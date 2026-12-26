@@ -1,0 +1,120 @@
+{
+  "dataset": "Asta Interaction Dataset (allenai/asta-user-interactions)",
+  "source_url": "https://huggingface.co/datasets/allenai/asta-user-interactions",
+  "license": "ODC-BY 1.0",
+  "cohort_start_utc": "2025-06-03 00:00:00",
+  "cohort_end_utc": "2025-08-20 23:59:59.999999",
+  "cohort_days": 79,
+  "event_window_hours": [
+    -1,
+    168
+  ],
+  "n_pf_threads": 69736,
+  "n_sqa_threads": 57383,
+  "n_threads_total": 127119,
+  "daily_avg": {
+    "pf_threads": 882.7,
+    "pf_shown_threads": 776.7,
+    "sqa_threads": 726.4,
+    "sqa_expanded_threads": 380.9
+  },
+  "funnels": {
+    "PF": {
+      "s1_query": {
+        "name": "① 发起检索",
+        "n": 69736,
+        "share_of_start_pct": 100.0,
+        "step_conversion_pct": null,
+        "step_drop_pct": null,
+        "lost_from_prev": 0
+      },
+      "s2_shown": {
+        "name": "② 展示 ≥1 篇结果",
+        "n": 61359,
+        "share_of_start_pct": 87.99,
+        "step_conversion_pct": 87.99,
+        "step_drop_pct": 12.01,
+        "lost_from_prev": 8377
+      },
+      "s3_click1": {
+        "name": "③ 点击 ≥1 篇文献",
+        "n": 24485,
+        "share_of_start_pct": 35.11,
+        "step_conversion_pct": 39.9,
+        "step_drop_pct": 60.1,
+        "lost_from_prev": 36874
+      },
+      "s4_click2": {
+        "name": "④ 点击 ≥2 篇文献",
+        "n": 13311,
+        "share_of_start_pct": 19.09,
+        "step_conversion_pct": 54.36,
+        "step_drop_pct": 45.64,
+        "lost_from_prev": 11174
+      },
+      "s5_click3": {
+        "name": "⑤ 点击 ≥3 篇文献",
+        "n": 8812,
+        "share_of_start_pct": 12.64,
+        "step_conversion_pct": 66.2,
+        "step_drop_pct": 33.8,
+        "lost_from_prev": 4499
+      }
+    },
+    "SQA": {
+      "s1_query": {
+        "name": "① 提交问题",
+        "n": 57383,
+        "share_of_start_pct": 100.0,
+        "step_conversion_pct": null,
+        "step_drop_pct": null,
+        "lost_from_prev": 0
+      },
+      "s2_expand1": {
+        "name": "② 展开 ≥1 个报告章节",
+        "n": 30089,
+        "share_of_start_pct": 52.44,
+        "step_conversion_pct": 52.44,
+        "step_drop_pct": 47.56,
+        "lost_from_prev": 27294
+      },
+      "s3_click1": {
+        "name": "③ 展开后点击 ≥1 篇引用",
+        "n": 5121,
+        "share_of_start_pct": 8.92,
+        "step_conversion_pct": 17.02,
+        "step_drop_pct": 82.98,
+        "lost_from_prev": 24968
+      },
+      "s4_click2": {
+        "name": "④ 展开后点击 ≥2 篇引用",
+        "n": 2801,
+        "share_of_start_pct": 4.88,
+        "step_conversion_pct": 54.7,
+        "step_drop_pct": 45.3,
+        "lost_from_prev": 2320
+      }
+    }
+  },
+  "position_ctr": {
+    "n_exact_positions": 999,
+    "total_impressions": 3544557,
+    "matched_clicks": 67972,
+    "pos0_ctr_pct": 20.5,
+    "pos40plus_ctr_pct": 0.36,
+    "top10_impression_share_pct": 16.4,
+    "top10_click_share_pct": 65.3
+  },
+  "ab_baselines": {
+    "PF": {
+      "metric": "展示≥1条结果后 7 日内点击≥1篇文献",
+      "baseline_pct": 39.9,
+      "daily_exposed_threads": 776.7
+    },
+    "SQA": {
+      "metric": "展开≥1个章节后 7 日内点击≥1篇引用",
+      "baseline_pct": 17.02,
+      "daily_exposed_threads": 380.9
+    }
+  }
+}

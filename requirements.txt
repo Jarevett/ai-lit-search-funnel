@@ -1,6 +1,6 @@
 pandas>=2.0
 numpy>=1.24
 scipy>=1.10
-statsmodels>=0.14
 matplotlib>=3.7
-PyMySQL>=1.1  # 可选：只有装载到 MySQL 8.0 时才需要
+pyarrow>=14.0
+requests>=2.31

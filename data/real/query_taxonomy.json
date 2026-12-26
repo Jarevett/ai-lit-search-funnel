@@ -1,0 +1,560 @@
+{
+  "query_taxonomy": {
+    "intent": {
+      "description": "What the user is trying to accomplish with their query",
+      "sqa": [
+        {
+          "name": "Broad Topic Exploration",
+          "description": "The user wants a general overview, literature review, or summary of a broad academic field or topic without highly specific constraints.",
+          "examples": [
+            "Conduct a literature review on the use of deep learning in focussed ultrasound stimulation",
+            "E-commerce",
+            "Theories of internalization"
+          ]
+        },
+        {
+          "name": "Specific Factual Retrieval",
+          "description": "The user is asking for a precise, factual piece of information, a specific data point, a statistic, or a historical detail. This intent is characterized by its specificity and aims for a direct, verifiable answer.",
+          "examples": [
+            "what is the best wavelength to check the hemolysis in plasma samples?",
+            "What was the first study examine sexual double standards? When was the term coined?",
+            "find user statistics for UniProt",
+            "I want to find parameters for T4 interactions with E.coli. In particular, I am interested in the lysis time (latency period) the burst size, the adsorption rate and its diffusion rate in soft agar. And I want good and existing citations",
+            "what are melt properties of high IV PET?"
+          ]
+        },
+        {
+          "name": "Concept Definition and Explanation",
+          "description": "The user seeks to understand the meaning, core principles, and fundamental aspects of a specific academic theory, concept, model, or term.",
+          "examples": [
+            "What are reasoning LLMs?",
+            "overview of the Scholarly Primitive Theory by John unsworth",
+            "What is \"Administration\" in Public Financial Administration"
+          ]
+        },
+        {
+          "name": "Comparative Analysis",
+          "description": "The user wants to understand the similarities, differences, advantages, and disadvantages between two or more concepts, theories, models, or methods.",
+          "examples": [
+            "employer brand vs employer branding",
+            "What are the differences and similarity between information foraging theory and exploratory search?",
+            "Compare the concept of world order between the theory of realism, liberalism, constructivism, postcolonialism, and critical theory in the science of international relations."
+          ]
+        },
+        {
+          "name": "Methodological and Procedural Guidance",
+          "description": "The user is looking for instructions, protocols, frameworks, or best practices for carrying out a specific research task, experiment, analysis, or procedure.",
+          "examples": [
+            "what can I do to parse effectively PDFs for RAG?",
+            "how to extract dna from blood for sepsis molecular diagnosis",
+            "What are the best research questions related to the following research Gap?\nThe development of truly personalized surgical systems presents multiple unresolved challenges that demand innovative research approaches. One fundamental obstacle is the lack of large-scale annotated datasets necessary for training AI algorithms capable of adapting to individual patient characteristics. To overcome this limitation, multidisciplinary collaboration between surgeons and AI researchers is essential to generate comprehensive training data, while meta-learning techniques offer a promising alternative approach for developing generalizable systems that can perform effectively with limited datasets. Current surgical systems typically fail to fully leverage the rich multimodal patient information available, including omics-data and lifestyle information, which could enable truly personalized diagnosis and treatment plans. Future AI technologies must advance beyond solely visual information to fuse multimodal data from various sensors, achieving more precise perception of complex surgical environments."
+          ]
+        },
+        {
+          "name": "Tool and Resource Discovery",
+          "description": "The user is searching for specific academic resources such as datasets, software tools, questionnaires, evaluation benchmarks, or code repositories relevant to their research.",
+          "examples": [
+            "Question answering datasets",
+            "find the deepfake dataset which contains some real-world perturbations.",
+            "What is the best questionnaire to measure mathematics anxiety?"
+          ]
+        },
+        {
+          "name": "Research Gap and Limitation Analysis",
+          "description": "The user aims to identify the limitations, unsolved problems, or unexplored areas (gaps) within a specific field of research, often to justify a new study or find a novel research direction.",
+          "examples": [
+            "Systematic reviews on AWE tools in EFL argumentative writing. What is the gap?",
+            "Limitations: What limitations are present in the theoretical literature on spatial poverty?",
+            "Review the SOTA and research gaps of organic neuromorphic computing in AI. For each of the top 8 methods, extract:\na) Key architectural or algorithmic ideas that make up the method and the relative pros and cons of it\nb) Reported SOTA metric on the canonical benchmark(s) and the delta or change vs. prior best benchmark score\nc) the code or data availability weblink or vendor for the method"
+          ]
+        },
+        {
+          "name": "Causal and Relational Inquiry",
+          "description": "The user wants to understand the relationship, impact, effect, or influence of one variable or concept on another. These queries often explore cause-and-effect connections or correlations.",
+          "examples": [
+            "Does sleep consistency benefit overall health",
+            "how do CEO power influence sustainability performance and financial performance of companies?",
+            "drivers of public support for cost-intensive policies"
+          ]
+        },
+        {
+          "name": "Focused Academic Synthesis",
+          "description": "The user requests a structured and constrained synthesis of academic literature, such as a systematic review, a meta-analysis, or a review limited to specific journals, timeframes, or methodologies.",
+          "examples": [
+            "Future of the Labor Market and Higher Education \"Only use articles from Q1 and Q2 journals.\"",
+            "Write a systematic review on soybean production challenges and opportunities in Ethiopia",
+            "Generate a comprehensive, citation-rich literature review (2014\u20132025) covering the following subtopics for a thesis on \"The Relationship Between Health Literacy, Utilization of Primary Healthcare, and Effectiveness of Care in Type 2 Diabetes Patients\". Prioritize high-impact journals (e.g., The Lancet, Diabetes Care), WHO/NIH reports, and systematic reviews. Use APA 7th referencing.\n3. Type 2 Diabetes\n\u2022\tEpidemiology:\nGlobal stats (IDF Diabetes Atlas 2021), Iran-specific data (STEPs surveys, 2016\u20132021). Highlight prevalence in Hamadan.\n\u2022\tRisk Factors & Complications:\nLink obesity, inactivity to complications (neuropathy, CVD). Cite Emerging Risk Factors Collaboration, 2015.\n\u2022\tSelf-Care Importance:\nDiscuss DSMQ scale (Schmitt et al., 2013) and Iranian self-care barriers (e.g., Shrivastava et al., 2016)."
+          ]
+        },
+        {
+          "name": "Academic Document Drafting",
+          "description": "The user explicitly asks for the generation of a specific academic document or a section of one, such as a proposal, a chapter, an abstract, or a detailed review, often providing a structured template or detailed instructions.",
+          "examples": [
+            "using APA 7 style with in text citation , write a literature review of about 2000 words about the relationship between : genre based theory and ESP tourism related writing instruction and challenges ESP Egyptian students face in tourism related writing",
+            "make me a study justification for Impacted canines and its association with dental anomalies in orthodontic patients: retrospective study in Palestine",
+            "write a comprehensive theoretical framework for attention and sustained attention"
+          ]
+        },
+        {
+          "name": "Problem Solving and Ideation",
+          "description": "The user presents a complex problem, a scenario, or a research objective and asks for potential solutions, innovative ideas, hypotheses, or new research directions.",
+          "examples": [
+            "I want to do \"quantization in MoE model inference\", find some related papers and recommend some ideas on this",
+            "how can the anthropomorphization of artificial intelligence influence teaching practices and learning outcomes in higher education?",
+            "Has any research been done to more fully articulate the collaboration/cooperation required between two intelligent species that want to coexist (ai and humanity) as a process of domestication? If so, is it us domesticating ai or ai domesticating humanity?"
+          ]
+        },
+        {
+          "name": "Problem-Solving & Application Inquiry",
+          "description": "User seeks research focused on solving a specific, practical problem or demonstrating the application of a theory or technology in a real-world context.",
+          "examples": [
+            "The Effect of a Program Based on Using Zoom Application on Developing Level Two Students' Business Vocabulary in the Faculty of Commerce \u2013 Hodeidah University, and their Attitudes Towards it.",
+            "Golf shot/swing analysis and feedback for self training",
+            "research paper on benefit of construction machineries application"
+          ]
+        },
+        {
+          "name": "Data Interpretation and Analysis Support",
+          "description": "The user needs help with interpreting or analyzing specific data, results, or observations. This can include understanding statistical outputs, analyzing images/spectra, or making sense of experimental findings.",
+          "examples": [
+            "analyze UV-Visible peak of HDPE at 281 nm",
+            "What is the clinical and biological implication and meaning of the blood and nail Selenium levels and the urine Selenium level? What is the main difference and what is the known clinical implications? i.e., diseases implication",
+            "analyzed uv visible spectrum of Fe3O4 nanopartticles at 262 nm"
+          ]
+        },
+        {
+          "name": "Content Generation and Expansion",
+          "description": "User provides a piece of existing text (such as an outline, abstract, or draft) and explicitly requests for it to be expanded, rewritten, or to have components like references generated for it. This is a direct instruction to create new content based on a prompt.",
+          "examples": [
+            "My research topic is \"The Effects of Virtual Reality Environments on Adult English Language Acquisition.\" Personalize the following questions so that they take into account my chosen topic.\n1.\tWhat is the concept and its fundamentals\no\tDefine your main topic and its definition?\n\u2022\tWhat are the key elements and variables related to your topic?\n\u2022\tWhat are the available underlying theories and frameworks for our topic?\n\u2022\tWhat is the origin of the topic (historical review of the theories and practices)?\n\u2022\tWhat are the existing dimensions of the variables?\n\n2.\tCurrent situation of the research in the filed\n\u2022\tWhat research methods were applied in the literature? \n\u2022\tWhat are the characteristics of the samples that were used in previous studies?\n\u2022\tWhat tools were used to collect the data?\n\u2022\tWhat types of software were used to analyze the data?\n\u2022\tWhat analytical methods were used to analyze the data?\n\u2022\tWhat are the key results obtained in the previous studies?\n\u2022\tWhat are the implications that the topic may have for the fields?\n\u2022\tWhat is the connection between the current topic and related topic in the filed?\n\u2022\tWhat are the influencing factors in the theoretical literature?\n\u2022\tWhat are the consequential issues in the theoretical literature?\n\u2022\tWhat are the most influencing articles written so far? (the most frequently cited articles)\n\u2022\tWho are the most influencing authors in the related literature?\n\n3.\tChallenges and related issues\n\u2022\tWhat are the existing challenges in conducting research on the given topic?\n\u2022\tWhat are the existing limitations in the literature?\n\u2022\tWhat are the potential ethical concerns?\n\n4.\tGaps\n\u2022\tWhat are the existing gaps?\n\u2022\tWhat are the unsolved questions?\n\u2022\tWhat innovations the literature have on the topic?\n\u2022\tWhat are the future trends mentioned in the literature?\n\u2022\tWhat are the suggested areas for future research?\n\u2022\tHow can we do more effective research on the topic?",
+            "melhore essa analise A Figura exibe dois picos expressivos de impactos ambientais causados nos anos de 2019 e 2022, ambos pela Unidade 2 - Log\u00edstica Reversa. Ao analisar a contribui\u00e7\u00e3o por tipo de material, destaca-se o poliestireno de alto impacto (HIPS) como principal respons\u00e1vel por esse aumento, ver Ap\u00eandice A.6.3.\nO dataset utilizado para modelar o material recicl\u00e1vel HIPS, Waste polystyrene {BR}| market for waste polystyrene | APOS, S, representa uma mistura de tecnologias de disposi\u00e7\u00e3o final ambientalmente ineficientes (aterros, lix\u00f5es). Essa escolha foi considerada a mais adequada dentre os dados dispon\u00edveis por sua coer\u00eancia com a realidade brasileira de gest\u00e3o de res\u00edduos pl\u00e1sticos e sua compatibilidade com os materiais polim\u00e9ricos do grupo do HIPS.\nA utiliza\u00e7\u00e3o desse processo possivelmente teve forte influ\u00eancia nos resultados da categoria de eutrofiza\u00e7\u00e3o da \u00e1gua doce.\nPor outro lado, observa-se tamb\u00e9m pela Figura 14, o impacto evitado na Unidade 1 - Manufatura em 2019, especialmente relacionado ao aumento de recupera\u00e7\u00e3o de cobre e metais ferrosos.\nAo reciclar cobre e metais ferrosos, a ind\u00fastria evita a extra\u00e7\u00e3o e o processamento de mat\u00e9rias-primas virgens, que s\u00e3o processos impactantes ambientalmente (gera\u00e7\u00e3o de efluentes e res\u00edduos l\u00edquidos ricos em nutrientes (ex. fosfato, nitrato).",
+            "The method of chemical coprecipitation allows to obtain barium hexaferrite with controlled characteristics at relatively low synthesis temperatures. The method is based on the co-precipitation of iron and barium ions from aqueous solutions of their salts with the addition of an alkaline precipitant, which ensures homogeneous mixing of components at the atomic level.\nThe technological process includes several key steps. First, aqueous solutions of metal salts are prepared, often with a small iron deficiency (10-15%) to suppress crystallite growth. The addition of sodium hydroxide (pH 13-14) precipitates hydroxides, which are then oxidized by either air purging or the addition of hydrogen peroxide. The combination of H\u2082O\u2082 with pH control by washing is particularly effective in reducing the synthesis temperature to 600\u00b0C.\nSeparation of the precipitate by centrifugation (instead of decantation) gives denser and more homogeneous products. After washing and drying, the precursor is heat treated at 750-900 \u00b0C, which is significantly lower than the temperatures of the ceramic method. As a result, submicron powders with grain sizes less than 1 micron (down to 0.1 micron under optimal conditions) with improved magnetic characteristics are obtained.\nThe advantages of the method include low-temperature synthesis, high homogeneity of the products, the possibility of controlling the particle size, and the prospect of creating composite materials.\n\n////////////////////// Without changing the original text in any way, select literary sources that can be related in some way to what is written If you find something, put a link to the source right after the sentence."
+          ]
+        },
+        {
+          "name": "Complex Cross-Paper Synthesis",
+          "description": "The user requires complex reasoning that involves synthesizing information across multiple research papers to understand relationships, trace evolution of concepts, identify emergent patterns, or connect insights from different disciplines. These queries cannot be answered by examining papers in isolation but require integration and analysis of findings across multiple sources.",
+          "examples": [
+            "How has the conditional Pesin entropy formula evolved in the literature on coupled dynamical systems, and what are the key theoretical extensions and empirical validations that connect conditional Lyapunov exponents to information-theoretic measures of predictability in driven systems?",
+            "Has any research been done to more fully articulate the collaboration/cooperation required between two intelligent species that want to coexist (ai and humanity) as a process of domestication? If so, is it us domesticating ai or ai domesticating humanity?",
+            "topological structure of knowledge networks or knowledge maps or concept maps or knowledge graphs or citation networks regarding domains. include modularity and community structure."
+          ]
+        },
+        {
+          "name": "Citation & Evidence Finding",
+          "description": "User provides a specific claim, statement, or fact and requests academic sources that can be used as a citation to support it.",
+          "examples": [
+            "Please search for literature to prove that BAK is mainly distributed on the outer membrane of mitochondria",
+            "it was shown that hydroxyl groups, for example, can form intramolecular hydrogen bonds with neighboring groups, which leads to the formation of planar conjugated molecular skeletons suitable for \u03c0\u2013\u03c0 stacking and thus changing the elasticity of the crystal. find me a citation for that",
+            "Media video dan televisi adalah media pembelajaran yang menggabungkan unsur visual (gambar bergerak) dan audio (suara), yang katanya sangat efektif dalam menyampaikan materi yang kompleks dan dinamis.\n\n\ncarikan sumbernya"
+          ]
+        },
+        {
+          "name": "Specific Paper Retrieval",
+          "description": "User attempts to locate a single, known academic paper, often using a DOI, a partial citation, or specific author and title information.",
+          "examples": [
+            "10.1097/PRS.0000000000008882",
+            "To improve the adaptability of control systems, researchers have investigated various optimization methods. In their recent study, Amiri et al. introduced an initialized model reference adaptive controller (IMRAC) designed for real-time joint trajectory tracking [16].  find this paper",
+            "Smith J, et al. The regulation of sperm motility and male fertility by phosphoinositide 3-kinase (PI3K) pathways[J]. Human Reproduction Update, 2022, 28(12): 787-796."
+          ]
+        }
+      ],
+      "pf": [
+        {
+          "name": "Broad Topic Exploration",
+          "description": "The user wants a general overview, literature review, or summary of a broad academic field or topic without highly specific constraints.",
+          "examples": [
+            "Do a literature review on artificial intelligence in management accounting",
+            "papers about the technological advances, debates and challenges in humanitarian aid",
+            "Show some exploratory qualitative studies on ELT"
+          ]
+        },
+        {
+          "name": "Specific Paper Retrieval",
+          "description": "User attempts to locate a single, known academic paper, often using a DOI, a partial citation, or specific author and title information.",
+          "examples": [
+            "10.1097/PRS.0000000000008882",
+            "To improve the adaptability of control systems, researchers have investigated various optimization methods. In their recent study, Amiri et al. introduced an initialized model reference adaptive controller (IMRAC) designed for real-time joint trajectory tracking [16].  find this paper",
+            "Smith J, et al. The regulation of sperm motility and male fertility by phosphoinositide 3-kinase (PI3K) pathways[J]. Human Reproduction Update, 2022, 28(12): 787-796."
+          ]
+        },
+        {
+          "name": "Complex Cross-Paper Synthesis",
+          "description": "The user requires complex reasoning that involves synthesizing information across multiple research papers to understand relationships, trace evolution of concepts, identify emergent patterns, or connect insights from different disciplines. These queries cannot be answered by examining papers in isolation but require integration and analysis of findings across multiple sources.",
+          "examples": [
+            "How has the conditional Pesin entropy formula evolved in the literature on coupled dynamical systems, and what are the key theoretical extensions and empirical validations that connect conditional Lyapunov exponents to information-theoretic measures of predictability in driven systems?",
+            "Has any research been done to more fully articulate the collaboration/cooperation required between two intelligent species that want to coexist (ai and humanity) as a process of domestication? If so, is it us domesticating ai or ai domesticating humanity?",
+            "topological structure of knowledge networks or knowledge maps or concept maps or knowledge graphs or citation networks regarding domains. include modularity and community structure."
+          ]
+        },
+        {
+          "name": "Citation & Evidence Finding",
+          "description": "User provides a specific claim, statement, or fact and requests academic sources that can be used as a citation to support it.",
+          "examples": [
+            "Please search for literature to prove that BAK is mainly distributed on the outer membrane of mitochondria",
+            "it was shown that hydroxyl groups, for example, can form intramolecular hydrogen bonds with neighboring groups, which leads to the formation of planar conjugated molecular skeletons suitable for \u03c0\u2013\u03c0 stacking and thus changing the elasticity of the crystal. find me a citation for that",
+            "Media video dan televisi adalah media pembelajaran yang menggabungkan unsur visual (gambar bergerak) dan audio (suara), yang katanya sangat efektif dalam menyampaikan materi yang kompleks dan dinamis.\n\n\ncarikan sumbernya"
+          ]
+        },
+        {
+          "name": "Methodological and Procedural Guidance",
+          "description": "The user is looking for instructions, protocols, frameworks, or best practices for carrying out a specific research task, experiment, analysis, or procedure.",
+          "examples": [
+            "How to screen the downstream pathways of ERK",
+            "How is alignment consistency ensured from part identification to measurement feedback in automated cells?",
+            "what is the importance of covering many different spatial configurations (speaker and interference position and/or realistic rooms/reverberation) for training robust speech enhancement algorithms"
+          ]
+        },
+        {
+          "name": "Concept Definition and Explanation",
+          "description": "The user seeks to understand the meaning, core principles, and fundamental aspects of a specific academic theory, concept, model, or term.",
+          "examples": [
+            "ppf",
+            "Definition of climate",
+            "What is artificial intelligence?"
+          ]
+        },
+        {
+          "name": "Comparative Analysis",
+          "description": "The user wants to understand the similarities, differences, advantages, and disadvantages between two or more concepts, theories, models, or methods.",
+          "examples": [
+            "find paper that comparing the American native or indigenous or village chicken egg and commercial chicken egg",
+            "Copare the papers of learning analytics through UTAUT and  TAM",
+            "Comparison of the efficiency of in-vitro digestibility to in-vivo digestibility"
+          ]
+        },
+        {
+          "name": "Tool and Resource Discovery",
+          "description": "The user is searching for specific academic resources such as datasets, software tools, questionnaires, evaluation benchmarks, or code repositories relevant to their research.",
+          "examples": [
+            "Papers introducing a dataset of an unscripted dialogue between 2 speakers (written or transcription) in English where there is an annotation of some property (emotion, age, gender etc..) of one of the speakers.",
+            "i need Research papers and open datasets on sports injuries. it also preferably needs to have sensor data such as fitbit or apple watch metrics. the goal is to use these datasets and then use machine learning to try to prevent these injuries from happening in the future. the research papers should generally be on using machine learning to predict injuries. also list as many papers as you can.",
+            "Document Processing LLM Benchmarks"
+          ]
+        },
+        {
+          "name": "Causal and Relational Inquiry",
+          "description": "The user wants to understand the relationship, impact, effect, or influence of one variable or concept on another. These queries often explore cause-and-effect connections or correlations.",
+          "examples": [
+            "How does fear of missing out influence the effect of mindfulness on academic procrastination among students?",
+            "The Impact of Corporate Governance Practices on Financial Inclusion; the mediating role of Financial Innovation",
+            "what are sex differences in psychiatric comorbidities among individuals with migraine?"
+          ]
+        },
+        {
+          "name": "Problem-Solving & Application Inquiry",
+          "description": "User seeks research focused on solving a specific, practical problem or demonstrating the application of a theory or technology in a real-world context.",
+          "examples": [
+            "The Effect of a Program Based on Using Zoom Application on Developing Level Two Students' Business Vocabulary in the Faculty of Commerce \u2013 Hodeidah University, and their Attitudes Towards it.",
+            "Golf shot/swing analysis and feedback for self training",
+            "research paper on benefit of construction machineries application"
+          ]
+        },
+        {
+          "name": "Focused Academic Synthesis",
+          "description": "The user requests a structured and constrained synthesis of academic literature, such as a systematic review, a meta-analysis, or a review limited to specific journals, timeframes, or methodologies.",
+          "examples": [
+            "emerging trends in communications sectors that Ofcom deals with",
+            "recent advances in nuclear fusion power",
+            "Must read papers for LLM"
+          ]
+        },
+        {
+          "name": "Content Generation and Expansion",
+          "description": "User provides a piece of existing text (such as an outline, abstract, or draft) and explicitly requests for it to be expanded, rewritten, or to have components like references generated for it. This is a direct instruction to create new content based on a prompt.",
+          "examples": [
+            "My research topic is \"The Effects of Virtual Reality Environments on Adult English Language Acquisition.\" Personalize the following questions so that they take into account my chosen topic.\n1.\tWhat is the concept and its fundamentals\no\tDefine your main topic and its definition?\n\u2022\tWhat are the key elements and variables related to your topic?\n\u2022\tWhat are the available underlying theories and frameworks for our topic?\n\u2022\tWhat is the origin of the topic (historical review of the theories and practices)?\n\u2022\tWhat are the existing dimensions of the variables?\n\n2.\tCurrent situation of the research in the filed\n\u2022\tWhat research methods were applied in the literature? \n\u2022\tWhat are the characteristics of the samples that were used in previous studies?\n\u2022\tWhat tools were used to collect the data?\n\u2022\tWhat types of software were used to analyze the data?\n\u2022\tWhat analytical methods were used to analyze the data?\n\u2022\tWhat are the key results obtained in the previous studies?\n\u2022\tWhat are the implications that the topic may have for the fields?\n\u2022\tWhat is the connection between the current topic and related topic in the filed?\n\u2022\tWhat are the influencing factors in the theoretical literature?\n\u2022\tWhat are the consequential issues in the theoretical literature?\n\u2022\tWhat are the most influencing articles written so far? (the most frequently cited articles)\n\u2022\tWho are the most influencing authors in the related literature?\n\n3.\tChallenges and related issues\n\u2022\tWhat are the existing challenges in conducting research on the given topic?\n\u2022\tWhat are the existing limitations in the literature?\n\u2022\tWhat are the potential ethical concerns?\n\n4.\tGaps\n\u2022\tWhat are the existing gaps?\n\u2022\tWhat are the unsolved questions?\n\u2022\tWhat innovations the literature have on the topic?\n\u2022\tWhat are the future trends mentioned in the literature?\n\u2022\tWhat are the suggested areas for future research?\n\u2022\tHow can we do more effective research on the topic?",
+            "melhore essa analise A Figura exibe dois picos expressivos de impactos ambientais causados nos anos de 2019 e 2022, ambos pela Unidade 2 - Log\u00edstica Reversa. Ao analisar a contribui\u00e7\u00e3o por tipo de material, destaca-se o poliestireno de alto impacto (HIPS) como principal respons\u00e1vel por esse aumento, ver Ap\u00eandice A.6.3.\nO dataset utilizado para modelar o material recicl\u00e1vel HIPS, Waste polystyrene {BR}| market for waste polystyrene | APOS, S, representa uma mistura de tecnologias de disposi\u00e7\u00e3o final ambientalmente ineficientes (aterros, lix\u00f5es). Essa escolha foi considerada a mais adequada dentre os dados dispon\u00edveis por sua coer\u00eancia com a realidade brasileira de gest\u00e3o de res\u00edduos pl\u00e1sticos e sua compatibilidade com os materiais polim\u00e9ricos do grupo do HIPS.\nA utiliza\u00e7\u00e3o desse processo possivelmente teve forte influ\u00eancia nos resultados da categoria de eutrofiza\u00e7\u00e3o da \u00e1gua doce.\nPor outro lado, observa-se tamb\u00e9m pela Figura 14, o impacto evitado na Unidade 1 - Manufatura em 2019, especialmente relacionado ao aumento de recupera\u00e7\u00e3o de cobre e metais ferrosos.\nAo reciclar cobre e metais ferrosos, a ind\u00fastria evita a extra\u00e7\u00e3o e o processamento de mat\u00e9rias-primas virgens, que s\u00e3o processos impactantes ambientalmente (gera\u00e7\u00e3o de efluentes e res\u00edduos l\u00edquidos ricos em nutrientes (ex. fosfato, nitrato).",
+            "The method of chemical coprecipitation allows to obtain barium hexaferrite with controlled characteristics at relatively low synthesis temperatures. The method is based on the co-precipitation of iron and barium ions from aqueous solutions of their salts with the addition of an alkaline precipitant, which ensures homogeneous mixing of components at the atomic level.\nThe technological process includes several key steps. First, aqueous solutions of metal salts are prepared, often with a small iron deficiency (10-15%) to suppress crystallite growth. The addition of sodium hydroxide (pH 13-14) precipitates hydroxides, which are then oxidized by either air purging or the addition of hydrogen peroxide. The combination of H\u2082O\u2082 with pH control by washing is particularly effective in reducing the synthesis temperature to 600\u00b0C.\nSeparation of the precipitate by centrifugation (instead of decantation) gives denser and more homogeneous products. After washing and drying, the precursor is heat treated at 750-900 \u00b0C, which is significantly lower than the temperatures of the ceramic method. As a result, submicron powders with grain sizes less than 1 micron (down to 0.1 micron under optimal conditions) with improved magnetic characteristics are obtained.\nThe advantages of the method include low-temperature synthesis, high homogeneity of the products, the possibility of controlling the particle size, and the prospect of creating composite materials.\n\n////////////////////// Without changing the original text in any way, select literary sources that can be related in some way to what is written If you find something, put a link to the source right after the sentence."
+          ]
+        },
+        {
+          "name": "Data Interpretation and Analysis Support",
+          "description": "The user needs help with interpreting or analyzing specific data, results, or observations. This can include understanding statistical outputs, analyzing images/spectra, or making sense of experimental findings.",
+          "examples": [
+            "analyze UV-Visible peak of HDPE at 281 nm",
+            "What is the clinical and biological implication and meaning of the blood and nail Selenium levels and the urine Selenium level? What is the main difference and what is the known clinical implications? i.e., diseases implication",
+            "analyzed uv visible spectrum of Fe3O4 nanopartticles at 262 nm"
+          ]
+        },
+        {
+          "name": "Problem Solving and Ideation",
+          "description": "The user presents a complex problem, a scenario, or a research objective and asks for potential solutions, innovative ideas, hypotheses, or new research directions.",
+          "examples": [
+            "I want to do \"quantization in MoE model inference\", find some related papers and recommend some ideas on this",
+            "how can the anthropomorphization of artificial intelligence influence teaching practices and learning outcomes in higher education?",
+            "Has any research been done to more fully articulate the collaboration/cooperation required between two intelligent species that want to coexist (ai and humanity) as a process of domestication? If so, is it us domesticating ai or ai domesticating humanity?"
+          ]
+        },
+        {
+          "name": "Research Gap and Limitation Analysis",
+          "description": "The user aims to identify the limitations, unsolved problems, or unexplored areas (gaps) within a specific field of research, often to justify a new study or find a novel research direction.",
+          "examples": [
+            "Systematic reviews on AWE tools in EFL argumentative writing. What is the gap?",
+            "Limitations: What limitations are present in the theoretical literature on spatial poverty?",
+            "Review the SOTA and research gaps of organic neuromorphic computing in AI. For each of the top 8 methods, extract:\na) Key architectural or algorithmic ideas that make up the method and the relative pros and cons of it\nb) Reported SOTA metric on the canonical benchmark(s) and the delta or change vs. prior best benchmark score\nc) the code or data availability weblink or vendor for the method"
+          ]
+        },
+        {
+          "name": "Specific Factual Retrieval",
+          "description": "The user is asking for a precise, factual piece of information, a specific data point, a statistic, or a historical detail. This intent is characterized by its specificity and aims for a direct, verifiable answer.",
+          "examples": [
+            "what is the best wavelength to check the hemolysis in plasma samples?",
+            "What was the first study examine sexual double standards? When was the term coined?",
+            "find user statistics for UniProt",
+            "I want to find parameters for T4 interactions with E.coli. In particular, I am interested in the lysis time (latency period) the burst size, the adsorption rate and its diffusion rate in soft agar. And I want good and existing citations",
+            "what are melt properties of high IV PET?"
+          ]
+        }
+      ]
+    },
+    "phrasing": {
+      "description": "How the query is linguistically expressed",
+      "sqa": [
+        {
+          "name": "Keyword-style Query",
+          "description": "Short, often fragmentary, queries resembling search engine keywords or subject headings. No verbs or complete sentences; typically a list of nouns or concepts separated by spaces or simple punctuation.",
+          "examples": [
+            "sludge production MBBR",
+            "obsessive-compulsive personality",
+            "hydrogen production methods"
+          ]
+        },
+        {
+          "name": "Natural Language Question",
+          "description": "Fully formed, grammatically complete questions using natural language.",
+          "examples": [
+            "What is the role of agile human resource management in strategic entrepreneurship? The moderating role of corporate culture in service organizations in Jordan?",
+            "How can more effective research on Neuromarketing be conducted?",
+            "What are the most common ways (recently) to correct ocr errors"
+          ]
+        },
+        {
+          "name": "Explicit Instruction/Imperative",
+          "description": "Direct commands or requests instructing the system to perform an action (e.g., 'find...', 'review...', 'compare...'). May be simple or include detailed steps, but typically begins with an imperative verb.",
+          "examples": [
+            "Review papers on SOTA and research gaps in manifold learning in AI.",
+            "Find policies and events in European countries that demonstrate 'strategic autonomy' between 2016 and 2025.",
+            "Compare las membranas polim\u00e9ricas de inclusi\u00f3n respecto a cada uno de los m\u00e9todos convencionales de extracci\u00f3n de Co, Fe y Ni en agua"
+          ]
+        },
+        {
+          "name": "Complex Contextual Narrative",
+          "description": "Lengthy, detailed queries that provide substantial background context, motivations, definitions, or examples before asking a main question or issuing a command. These queries resemble a mini-narrative, sometimes including an abstract, data, citations, or technical context.",
+          "examples": [
+            "In this experiment, various culture systems for the GF677 rootstock were compared during the shoot proliferation stage...Is there an explanation in the scientific literature for why leaf number and leaf area are greater in the Plantform bioreactor...?",
+            "I have four papers and I want to combine them all to be a doctoral dissertation. here i show you some information of each paper and hope you can combine them all and provide a framework of introduction for me.",
+            "The performance of T-junction micromixers, as analysed in CFD models, is limited by fabrication realities...Include specific examples or case studies..."
+          ]
+        },
+        {
+          "name": "Multi-part/Multi-step Query",
+          "description": "Queries composed of multiple distinct sub-questions, tasks, or steps, often divided by letters, numbers, or separate sentences. The sub-queries are related but require separate or structured responses.",
+          "examples": [
+            "Review papers on SOTA and research gaps in manifold learning in AI. For each of the top 9 methods extract: a) Key architectural or algorithmic ideas... b) Reported SOTA metric... c) the code or data availability...",
+            "Describe what this cognitive ability encompasses and its significance within the broader assessment and explain its importance in psychology. Please use academic papers...for each part of your response.",
+            "Find me the research papers about interictal epileptiform discharges (IEDs), short-term synaptic depression (STD), and disconnected cortex. ... Does STD in excitatory neurons..."
+          ]
+        },
+        {
+          "name": "Boolean or Logical Operators",
+          "description": "Queries using explicit logical or Boolean operators or patterns (AND, OR, NOT, +, -, parentheses, slashes, etc.) to combine multiple search terms, constrain results, or designate alternatives. Sometimes appears as 'Topic A/Topic B', 'x, y AND z'.",
+          "examples": [
+            "adulteration detection in milk AND spectroscopy",
+            "machine learning OR deep learning applications in medical imaging",
+            "neural network NOT convolutional"
+          ]
+        },
+        {
+          "name": "Citation/Format Specification",
+          "description": "Queries where the format or style of the answer is explicitly specified, such as requiring specific citation styles (APA, etc.), in-text citations, references, or structured bibliographies.",
+          "examples": [
+            "use APA style citation apply in-text citation and write what the meaning of 'innovation'",
+            "Please use academic papers and books when formulating your response. Ensure to provide references for each part of your response. Indicate the page number for each reference in your response.",
+            "Include appropriate references."
+          ]
+        }
+      ],
+      "pf": [
+        {
+          "name": "Keyword-style Query",
+          "description": "Short, often fragmentary, queries resembling search engine keywords or subject headings. No verbs or complete sentences; typically a list of nouns or concepts separated by spaces or simple punctuation.",
+          "examples": [
+            "algorithmic trading",
+            "ppf",
+            "bayesian optimization applications"
+          ]
+        },
+        {
+          "name": "Natural Language Question",
+          "description": "Fully formed, grammatically complete questions using natural language.",
+          "examples": [
+            "How does fear of missing out influence the effect of mindfulness on academic procrastination among students?",
+            "Do a literature review on artificial intelligence in management accounting",
+            "What cognitive strategies and techniques can improve focus and concentration for artists seeking to enhance their drawing skills?"
+          ]
+        },
+        {
+          "name": "Explicit Instruction/Imperative",
+          "description": "Direct commands or requests instructing the system to perform an action (e.g., 'find...', 'review...', 'compare...'). May be simple or include detailed steps, but typically begins with an imperative verb.",
+          "examples": [
+            "Find papers that refer to the relationships between degradation ability of PROTAC and potency or affinity of POI ligand itself.",
+            "Give papers on finetuning an llm for writing research papers",
+            "Find systematic reviews and/or clinical practice guidelines published in the last 10 years (2014\u20132025) that address the indications, contraindications, and clinical recommendations for the use of glutamine, synbiotics (or probiotics), and soluble/insoluble fibers in hospitalized patients (inpatient or clinical hospital settings)."
+          ]
+        },
+        {
+          "name": "Complex Contextual Narrative",
+          "description": "Lengthy, detailed queries that provide substantial background context, motivations, definitions, or examples before asking a main question or issuing a command. These queries resemble a mini-narrative, sometimes including an abstract, data, citations, or technical context.",
+          "examples": [
+            "As restored ecosystems evolve towards the composition and structure characteristic of native vegetation before disturbance, their capacity to fix atmospheric carbon increases exponentially.",
+            "Equilibrium analysis enables the assessment of whether observed outcomes reflect a stable strategic configuration or are likely to evolve under perturbations, such as regulatory interventions or market shocks. By comparing equilibria in different institutional settings or policy regimes, one can quantify the effects of rules and incentives on agent behaviour and system performance.",
+            "Papers about innovation and hurdles within industries that prevent it. How companies, schools , collectives need to work innovation, risk taking, experimentation into their core principles to encourage innovation and how current trends [...]"
+          ]
+        },
+        {
+          "name": "Boolean or Logical Operators",
+          "description": "Queries using explicit logical or Boolean operators or patterns (AND, OR, NOT, +, -, parentheses, slashes, etc.) to combine multiple search terms, constrain results, or designate alternatives. Sometimes appears as 'Topic A/Topic B', 'x, y AND z'.",
+          "examples": [
+            "Find systematic reviews and/or clinical practice guidelines published in the last 10 years (2014\u20132025) that address the indications, contraindications, and clinical recommendations for the use of glutamine, synbiotics (or probiotics), and soluble/insoluble fibers in hospitalized patients (inpatient or clinical hospital settings).",
+            "Papers introducing a dataset of an unscripted dialogue between 2 speakers (written or transcription) in English where there is an annotation of some property (emotion, age, gender etc..) of one of the speakers.",
+            "Stretching exercises are commonly integrated into physical education programs, warm-up routines, and rehabilitation practices to enhance flexibility, strength, and gross motor performance"
+          ]
+        },
+        {
+          "name": "Multi-part/Multi-step Query",
+          "description": "Queries composed of multiple distinct sub-questions, tasks, or steps, often divided by letters, numbers, or separate sentences. The sub-queries are related but require separate or structured responses.",
+          "examples": [
+            "Review papers on SOTA and research gaps in manifold learning in AI. For each of the top 9 methods extract: a) Key architectural or algorithmic ideas... b) Reported SOTA metric... c) the code or data availability...",
+            "Describe what this cognitive ability encompasses and its significance within the broader assessment and explain its importance in psychology. Please use academic papers...for each part of your response.",
+            "Find me the research papers about interictal epileptiform discharges (IEDs), short-term synaptic depression (STD), and disconnected cortex. ... Does STD in excitatory neurons..."
+          ]
+        },
+        {
+          "name": "Citation/Format Specification",
+          "description": "Queries where the format or style of the answer is explicitly specified, such as requiring specific citation styles (APA, etc.), in-text citations, references, or structured bibliographies.",
+          "examples": [
+            "use APA style citation apply in-text citation and write what the meaning of 'innovation'",
+            "Please use academic papers and books when formulating your response. Ensure to provide references for each part of your response. Indicate the page number for each reference in your response.",
+            "Include appropriate references."
+          ]
+        }
+      ]
+    },
+    "search_criteria": {
+      "description": "What constraints or filters the user applies to their search",
+      "sqa": [
+        {
+          "name": "Methodology-Specific Criteria",
+          "description": "Queries where the user requires specific methods, approaches, analytical techniques, or experimental designs to be present in the search results. This can include demands for computational models, experimental paradigms, or meta-analyses.",
+          "examples": [
+            "Fe dopped ZnO and its composite with zeolite, explain crystallite size by Scherrer and Williamson-Hall models and compare",
+            "meta analysis on behavioral epigenetics dogs and cats focus on clinical applications as preventive medicine with a final conclusion",
+            "compare las membranas polim\u00e9ricas de inclusi\u00f3n respecto a cada uno de  los m\u00e9todos convencionales de extracci\u00f3n de Co, Fe y Ni en agua"
+          ]
+        },
+        {
+          "name": "Publication Type/Quality Filters",
+          "description": "Queries that require certain types of literature based on format, peer review status, or journal ranking, such as papers, theses, reviews, or guidelines, with or without requirements for high-impact or reputable sources.",
+          "examples": [
+            "Review papers on SOTA and research gaps in manifold learning in AI.",
+            "provide several examples from original research articles published post-2020, excluding review articles",
+            "find articles suggesting a research gap on the influence of OFW parentage for a student's desire to work abroad"
+          ]
+        },
+        {
+          "name": "Temporal Constraints",
+          "description": "Queries that include requirements related to the *publication date* or period of the information (e.g., recent literature, post-2020, historical periods). This includes searching within specific timeframes or for recent advances.",
+          "examples": [
+            "Find policies and events in European countries that demonstrate \"strategic autonomy\" between 2016 and 2025.",
+            "provide several examples from original research articles published post-2020, excluding review articles",
+            "Latest research on social loneliness and perfectionism"
+          ]
+        },
+        {
+          "name": "Metadata-Based Criteria",
+          "description": "Queries specifying attributes of the publications or their creators, such as language, authorship, institutional affiliation, location/country, or publication venue (journal, conference, etc.).",
+          "examples": [
+            "in welchen Studien wurde das R paket treeclim verwendet und was wurde damit gemacht?",
+            "Shahinda Rezk",
+            "search for papers published in NeurIPS about reinforcement learning"
+          ]
+        },
+        {
+          "name": "Citation and Impact-Based Criteria",
+          "description": "Queries that specify requirements related to citation counts, impact factors, highly-cited papers, or seminal works in a field. This can include searching for influential or foundational studies.",
+          "examples": [
+            "find the most highly cited papers on deep learning optimization",
+            "seminal works on contract-net protocols",
+            "SOTA metric on the canonical benchmark(s) and the delta or change vs. prior best benchmark score"
+          ]
+        },
+        {
+          "name": "Data/Resource Availability Criteria",
+          "description": "Queries that ask for studies or papers with available datasets, code, experimental materials, or other resources for reproducibility or re-use. This category includes explicit requests for supplementary information or links to data/code.",
+          "examples": [
+            "the code or data availability weblink or vendor for the method",
+            "I want TB expression system papers with downloadable protocols",
+            "review papers listing open datasets for computational linguistics"
+          ]
+        }
+      ],
+      "pf": [
+        {
+          "name": "Methodology-Specific Criteria",
+          "description": "Queries where the user requires specific methods, approaches, analytical techniques, or experimental designs to be present in the search results. This can include demands for computational models, experimental paradigms, or meta-analyses.",
+          "examples": [
+            "papers which use Nobel laureates' publication data to study interdisciplinary research",
+            "Equilibrium analysis enables the assessment of whether observed outcomes reflect a stable strategic configuration or are likely to evolve under perturbations",
+            "Find systematic reviews and/or clinical practice guidelines published in the last 10 years (2014\u20132025) that address the indications, contraindications, and clinical recommendations for the use of glutamine, synbiotics (or probiotics), and soluble/insoluble fibers in hospitalized patients"
+          ]
+        },
+        {
+          "name": "Temporal Constraints",
+          "description": "Queries that include requirements related to the *publication date* or period of the information (e.g., recent literature, post-2020, historical periods). This includes searching within specific timeframes or for recent advances.",
+          "examples": [
+            "Find systematic reviews and/or clinical practice guidelines published in the last 10 years (2014\u20132025) that address the indications, contraindications, and clinical recommendations for the use of glutamine, synbiotics (or probiotics), and soluble/insoluble fibers in hospitalized patients",
+            "papers that have been published between 2023 and 2025",
+            "papers about recent advances in communications sectors that Ofcom deals with"
+          ]
+        },
+        {
+          "name": "Metadata-Based Criteria",
+          "description": "Queries specifying attributes of the publications or their creators, such as language, authorship, institutional affiliation, location/country, or publication venue (journal, conference, etc.).",
+          "examples": [
+            "Language: English or Portuguese.",
+            "jurnal tentang Teori stimulus respons Neal E.Miller & John Dollard",
+            "In Sri Lanka, when a government employee is promoted ..."
+          ]
+        },
+        {
+          "name": "Publication Type/Quality Filters",
+          "description": "Queries that require certain types of literature based on format, peer review status, or journal ranking, such as papers, theses, reviews, or guidelines, with or without requirements for high-impact or reputable sources.",
+          "examples": [
+            "Find systematic reviews and/or clinical practice guidelines published in the last 10 years (2014\u20132025) that address the indications, contraindications, and clinical recommendations for the use of glutamine, synbiotics (or probiotics), and soluble/insoluble fibers in hospitalized patients",
+            "any paper or thesis about nostalgia and self construal",
+            "por favor me das una tesis de maestr\u00eda de control constitucional"
+          ]
+        },
+        {
+          "name": "Citation and Impact-Based Criteria",
+          "description": "Queries that specify requirements related to citation counts, impact factors, highly-cited papers, or seminal works in a field. This can include searching for influential or foundational studies.",
+          "examples": [
+            "papers which use Nobel laureates' publication data to study interdisciplinary research",
+            "Find papers that refer to the relationships between degradation ability of PROTAC and potency or affinity of POI ligand itself.",
+            "Find papers that explore mechanisms that stimulate agent cooperation in MARL."
+          ]
+        },
+        {
+          "name": "Data/Resource Availability Criteria",
+          "description": "Queries that ask for studies or papers with available datasets, code, experimental materials, or other resources for reproducibility or re-use. This category includes explicit requests for supplementary information or links to data/code.",
+          "examples": [
+            "the code or data availability weblink or vendor for the method",
+            "I want TB expression system papers with downloadable protocols",
+            "review papers listing open datasets for computational linguistics"
+          ]
+        }
+      ]
+    }
+  }
+}

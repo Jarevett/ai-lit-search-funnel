@@ -1,0 +1,10 @@
+{
+  "total_queries": 338469,
+  "unique_queries": 290905,
+  "pii_queries_detected": 101,
+  "queries_after_filtering": 338366,
+  "sqa_before": 127568,
+  "sqa_after": 127531,
+  "pf_before": 210901,
+  "pf_after": 210835
+}
