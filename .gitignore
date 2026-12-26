@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 本地数据库（由 01_load.py 重新生成，不入库）
+data/lit_search.sqlite
+
+# 环境变量 / 编辑器
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

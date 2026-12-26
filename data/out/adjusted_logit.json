@@ -1,0 +1,81 @@
+{
+  "n_sessions_with_browse": 22724,
+  "n_users_clusters": 4631,
+  "baseline_open_rate_pct": 60.58,
+  "covariates": [
+    "query_type",
+    "device",
+    "user_type",
+    "top1_relevance",
+    "result_count_log",
+    "latency_s"
+  ],
+  "reference_levels": {
+    "query_type": "keyword",
+    "device": "web",
+    "user_type": "undergraduate"
+  },
+  "covariance": "cluster-robust by user_id (GLM Binomial, logit link)",
+  "converged": true,
+  "deviance": 29209.126023877467,
+  "df_resid": 22714.0,
+  "effects": [
+    {
+      "contrast": "query_type: NL vs keyword",
+      "crude_risk_diff_pp": -17.97,
+      "adjusted_risk_diff_pp": -16.46,
+      "adj_ci_low_pp": -17.75,
+      "adj_ci_high_pp": -15.18,
+      "adj_significant_0.05": true
+    },
+    {
+      "contrast": "device: mobile vs web",
+      "crude_risk_diff_pp": -14.69,
+      "adjusted_risk_diff_pp": -13.61,
+      "adj_ci_low_pp": -15.11,
+      "adj_ci_high_pp": -12.11,
+      "adj_significant_0.05": true
+    },
+    {
+      "contrast": "device: desktop vs web",
+      "crude_risk_diff_pp": 0.77,
+      "adjusted_risk_diff_pp": 0.6,
+      "adj_ci_low_pp": -1.49,
+      "adj_ci_high_pp": 2.69,
+      "adj_significant_0.05": false
+    },
+    {
+      "contrast": "user_type: faculty vs undergraduate",
+      "crude_risk_diff_pp": 10.75,
+      "adjusted_risk_diff_pp": 5.25,
+      "adj_ci_low_pp": 2.96,
+      "adj_ci_high_pp": 7.54,
+      "adj_significant_0.05": true
+    },
+    {
+      "contrast": "user_type: grad vs undergraduate",
+      "crude_risk_diff_pp": 5.87,
+      "adjusted_risk_diff_pp": 2.85,
+      "adj_ci_low_pp": 1.24,
+      "adj_ci_high_pp": 4.45,
+      "adj_significant_0.05": true
+    },
+    {
+      "contrast": "user_type: industry vs undergraduate",
+      "crude_risk_diff_pp": 4.3,
+      "adjusted_risk_diff_pp": -0.38,
+      "adj_ci_low_pp": -2.75,
+      "adj_ci_high_pp": 2.0,
+      "adj_significant_0.05": false
+    },
+    {
+      "contrast": "top1_relevance: +0.10",
+      "crude_risk_diff_pp": null,
+      "adjusted_risk_diff_pp": 2.03,
+      "adj_ci_low_pp": 1.6,
+      "adj_ci_high_pp": 2.46,
+      "adj_significant_0.05": true
+    }
+  ],
+  "note": "Observational adjustment only; cannot replace randomized experiments or rule out unmeasured confounding."
+}

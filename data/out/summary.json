@@ -1,0 +1,379 @@
+{
+  "n_sessions": 24000,
+  "n_active_users": 4683,
+  "n_queries": 29372,
+  "n_events": 117704,
+  "steps": [
+    {
+      "step_no": 1,
+      "step_name": "发起检索",
+      "event_type": "query_submit",
+      "sessions": 24000,
+      "prev_sessions": NaN,
+      "drop_sessions": NaN,
+      "overall_conversion_pct": 100.0,
+      "step_conversion_pct": NaN,
+      "step_drop_pct": NaN,
+      "drop_pp_of_total": NaN,
+      "step_conv_ci_low_pct": NaN,
+      "step_conv_ci_high_pct": NaN,
+      "step_drop_ci_low_pct": NaN,
+      "step_drop_ci_high_pct": NaN
+    },
+    {
+      "step_no": 2,
+      "step_name": "获得结果",
+      "event_type": "results_rendered",
+      "sessions": 23409,
+      "prev_sessions": 24000.0,
+      "drop_sessions": 591.0,
+      "overall_conversion_pct": 97.54,
+      "step_conversion_pct": 97.54,
+      "step_drop_pct": 2.46,
+      "drop_pp_of_total": 2.46,
+      "step_conv_ci_low_pct": 97.33368810104737,
+      "step_conv_ci_high_pct": 97.72609655527505,
+      "step_drop_ci_low_pct": 2.273903444724951,
+      "step_drop_ci_high_pct": 2.666311898952628
+    },
+    {
+      "step_no": 3,
+      "step_name": "浏览结果",
+      "event_type": "result_browse",
+      "sessions": 22724,
+      "prev_sessions": 23409.0,
+      "drop_sessions": 685.0,
+      "overall_conversion_pct": 94.68,
+      "step_conversion_pct": 97.07,
+      "step_drop_pct": 2.93,
+      "drop_pp_of_total": 2.85,
+      "step_conv_ci_low_pct": 96.85002662551764,
+      "step_conv_ci_high_pct": 97.28207621540813,
+      "step_drop_ci_low_pct": 2.717923784591875,
+      "step_drop_ci_high_pct": 3.1499733744823573
+    },
+    {
+      "step_no": 4,
+      "step_name": "打开文献",
+      "event_type": "doc_open",
+      "sessions": 13767,
+      "prev_sessions": 22724.0,
+      "drop_sessions": 8957.0,
+      "overall_conversion_pct": 57.36,
+      "step_conversion_pct": 60.58,
+      "step_drop_pct": 39.42,
+      "drop_pp_of_total": 37.32,
+      "step_conv_ci_low_pct": 59.94642346232681,
+      "step_conv_ci_high_pct": 61.2170469390088,
+      "step_drop_ci_low_pct": 38.7829530609912,
+      "step_drop_ci_high_pct": 40.05357653767319
+    },
+    {
+      "step_no": 5,
+      "step_name": "有效动作",
+      "event_type": "value_action",
+      "sessions": 9078,
+      "prev_sessions": 13767.0,
+      "drop_sessions": 4689.0,
+      "overall_conversion_pct": 37.83,
+      "step_conversion_pct": 65.94,
+      "step_drop_pct": 34.06,
+      "drop_pp_of_total": 19.54,
+      "step_conv_ci_low_pct": 65.14430949711695,
+      "step_conv_ci_high_pct": 66.72738122798901,
+      "step_drop_ci_low_pct": 33.272618772010986,
+      "step_drop_ci_high_pct": 34.85569050288305
+    }
+  ],
+  "biggest_drop": {
+    "from_step": 3,
+    "to_step": 4,
+    "from_name": "浏览结果",
+    "to_name": "打开文献",
+    "drop_sessions": 8957,
+    "step_drop_pct": 39.42,
+    "drop_pp_of_total": 37.32,
+    "step_conversion_pct": 60.58
+  },
+  "second_drop": {
+    "from_step": 4,
+    "to_step": 5,
+    "to_name": "有效动作",
+    "step_drop_pct": 34.06,
+    "drop_pp_of_total": 19.54
+  },
+  "segments": {
+    "device:web": {
+      "sessions": 15815,
+      "browse_n": 14949,
+      "open_k": 9573,
+      "browse_to_open_pct": 64.04,
+      "overall_value_pct": 40.33
+    },
+    "device:mobile": {
+      "sessions": 5762,
+      "browse_n": 5465,
+      "open_k": 2697,
+      "browse_to_open_pct": 49.35,
+      "overall_value_pct": 30.2
+    },
+    "device:desktop": {
+      "sessions": 2423,
+      "browse_n": 2310,
+      "open_k": 1497,
+      "browse_to_open_pct": 64.81,
+      "overall_value_pct": 39.62
+    },
+    "query_type:keyword": {
+      "sessions": 12526,
+      "browse_n": 11937,
+      "open_k": 8250,
+      "browse_to_open_pct": 69.11,
+      "overall_value_pct": 43.4
+    },
+    "query_type:natural_language": {
+      "sessions": 11474,
+      "browse_n": 10787,
+      "open_k": 5517,
+      "browse_to_open_pct": 51.14,
+      "overall_value_pct": 31.74
+    },
+    "user_type:grad": {
+      "sessions": 10562,
+      "browse_n": 9989,
+      "open_k": 6181,
+      "browse_to_open_pct": 61.88,
+      "overall_value_pct": 39.82
+    },
+    "user_type:undergraduate": {
+      "sessions": 7320,
+      "browse_n": 6921,
+      "open_k": 3876,
+      "browse_to_open_pct": 56.0,
+      "overall_value_pct": 33.16
+    },
+    "user_type:faculty": {
+      "sessions": 3328,
+      "browse_n": 3164,
+      "open_k": 2112,
+      "browse_to_open_pct": 66.75,
+      "overall_value_pct": 44.32
+    },
+    "user_type:industry": {
+      "sessions": 2790,
+      "browse_n": 2650,
+      "open_k": 1598,
+      "browse_to_open_pct": 60.3,
+      "overall_value_pct": 34.77
+    }
+  },
+  "segment_tests": [
+    {
+      "dimension": "query_type",
+      "comparison": "自然语言问句 vs 关键词",
+      "group_a": "自然语言问句",
+      "group_b": "关键词",
+      "n_a": 10787,
+      "k_a": 5517,
+      "rate_a_pct": 51.14489663483823,
+      "n_b": 11937,
+      "k_b": 8250,
+      "rate_b_pct": 69.11284242271928,
+      "diff_pp": -17.967945787881046,
+      "ci_low_pp": -19.22365327863483,
+      "ci_high_pp": -16.71223829712726,
+      "z": -27.678198005139425,
+      "p_value": 1.2779225188843838e-168,
+      "p_holm": 7.667535113306303e-168
+    },
+    {
+      "dimension": "device",
+      "comparison": "移动端 vs Web 端",
+      "group_a": "移动端",
+      "group_b": "Web 端",
+      "n_a": 5465,
+      "k_a": 2697,
+      "rate_a_pct": 49.350411710887464,
+      "n_b": 14949,
+      "k_b": 9573,
+      "rate_b_pct": 64.03772827613888,
+      "diff_pp": -14.687316565251407,
+      "ci_low_pp": -16.21989384356814,
+      "ci_high_pp": -13.154739286934674,
+      "z": -18.9743322510713,
+      "p_value": 2.7802148634538356e-80,
+      "p_holm": 1.390107431726918e-79
+    },
+    {
+      "dimension": "device",
+      "comparison": "桌面客户端 vs Web 端",
+      "group_a": "桌面客户端",
+      "group_b": "Web 端",
+      "n_a": 2310,
+      "k_a": 1497,
+      "rate_a_pct": 64.8051948051948,
+      "n_b": 14949,
+      "k_b": 9573,
+      "rate_b_pct": 64.03772827613888,
+      "diff_pp": 0.7674665290559379,
+      "ci_low_pp": -1.3265009245836452,
+      "ci_high_pp": 2.8614339826955213,
+      "z": 0.715805889710496,
+      "p_value": 0.4741112151756084,
+      "p_holm": 0.4741112151756084
+    },
+    {
+      "dimension": "user_type",
+      "comparison": "高校教师/科研人员 vs 本科生",
+      "group_a": "高校教师/科研人员",
+      "group_b": "本科生",
+      "n_a": 3164,
+      "k_a": 2112,
+      "rate_a_pct": 66.75094816687736,
+      "n_b": 6921,
+      "k_b": 3876,
+      "rate_b_pct": 56.00346770697876,
+      "diff_pp": 10.747480459898606,
+      "ci_low_pp": 8.731985947942956,
+      "ci_high_pp": 12.762974971854257,
+      "z": 10.197023018993455,
+      "p_value": 2.0444309593111633e-24,
+      "p_holm": 8.177723837244653e-24
+    },
+    {
+      "dimension": "user_type",
+      "comparison": "硕博研究生 vs 本科生",
+      "group_a": "硕博研究生",
+      "group_b": "本科生",
+      "n_a": 9989,
+      "k_a": 6181,
+      "rate_a_pct": 61.87806587245971,
+      "n_b": 6921,
+      "k_b": 3876,
+      "rate_b_pct": 56.00346770697876,
+      "diff_pp": 5.874598165480949,
+      "ci_low_pp": 4.366364396744764,
+      "ci_high_pp": 7.382831934217133,
+      "z": 7.651045934495805,
+      "p_value": 1.9935110943047784e-14,
+      "p_holm": 5.980533282914336e-14
+    },
+    {
+      "dimension": "user_type",
+      "comparison": "企业研发人员 vs 本科生",
+      "group_a": "企业研发人员",
+      "group_b": "本科生",
+      "n_a": 2650,
+      "k_a": 1598,
+      "rate_a_pct": 60.301886792452834,
+      "n_b": 6921,
+      "k_b": 3876,
+      "rate_b_pct": 56.00346770697876,
+      "diff_pp": 4.29841908547407,
+      "ci_low_pp": 2.0989242226235687,
+      "ci_high_pp": 6.497913948324571,
+      "z": 3.8028517659732017,
+      "p_value": 0.00014303995122715002,
+      "p_holm": 0.00028607990245430005
+    }
+  ],
+  "retry": [
+    {
+      "step": "2→3",
+      "step_label": "获得结果→浏览结果",
+      "dropped_sessions": 685,
+      "dropped_with_retry": 23,
+      "retry_share_pct": 3.36
+    },
+    {
+      "step": "3→4",
+      "step_label": "浏览结果→打开文献",
+      "dropped_sessions": 8957,
+      "dropped_with_retry": 1437,
+      "retry_share_pct": 16.04
+    },
+    {
+      "step": "4→5",
+      "step_label": "打开文献→有效动作",
+      "dropped_sessions": 4689,
+      "dropped_with_retry": 842,
+      "retry_share_pct": 17.96
+    }
+  ],
+  "relevance": [
+    {
+      "bucket_no": 1,
+      "relevance_bucket": "Q1 相关性最低 25%",
+      "sessions_browsed": 5583,
+      "avg_top1_relevance": 0.388,
+      "sessions_opened": 3088,
+      "open_rate_pct": 55.31
+    },
+    {
+      "bucket_no": 2,
+      "relevance_bucket": "Q2",
+      "sessions_browsed": 5576,
+      "avg_top1_relevance": 0.529,
+      "sessions_opened": 3284,
+      "open_rate_pct": 58.9
+    },
+    {
+      "bucket_no": 3,
+      "relevance_bucket": "Q3",
+      "sessions_browsed": 5597,
+      "avg_top1_relevance": 0.628,
+      "sessions_opened": 3463,
+      "open_rate_pct": 61.87
+    },
+    {
+      "bucket_no": 4,
+      "relevance_bucket": "Q4 相关性最高 25%",
+      "sessions_browsed": 5589,
+      "avg_top1_relevance": 0.771,
+      "sessions_opened": 3732,
+      "open_rate_pct": 66.77
+    }
+  ],
+  "sensitivity": [
+    {
+      "scenario": "主口径：全部会话·任一次尝试",
+      "n_sessions": 24000,
+      "step2_drop_pct": 2.46,
+      "step3_drop_pct": 2.93,
+      "step4_drop_pct": 39.42,
+      "step5_drop_pct": 34.06,
+      "biggest_drop": "3→4 打开文献",
+      "biggest_drop_pct": 39.42
+    },
+    {
+      "scenario": "仅首次检索尝试",
+      "n_sessions": 24000,
+      "step2_drop_pct": 4.1,
+      "step3_drop_pct": 3.51,
+      "step4_drop_pct": 45.74,
+      "step5_drop_pct": 35.36,
+      "biggest_drop": "3→4 打开文献",
+      "biggest_drop_pct": 45.74
+    },
+    {
+      "scenario": "仅老用户（注册满 30 天）",
+      "n_sessions": 21618,
+      "step2_drop_pct": 2.54,
+      "step3_drop_pct": 2.93,
+      "step4_drop_pct": 39.57,
+      "step5_drop_pct": 33.91,
+      "biggest_drop": "3→4 打开文献",
+      "biggest_drop_pct": 39.57
+    },
+    {
+      "scenario": "仅新用户（注册不满 30 天）",
+      "n_sessions": 2382,
+      "step2_drop_pct": 1.76,
+      "step3_drop_pct": 2.91,
+      "step4_drop_pct": 38.03,
+      "step5_drop_pct": 35.37,
+      "biggest_drop": "3→4 打开文献",
+      "biggest_drop_pct": 38.03
+    }
+  ]
+}

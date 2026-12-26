@@ -1,0 +1,8 @@
+﻿contrast,crude_risk_diff_pp,adjusted_risk_diff_pp,adj_ci_low_pp,adj_ci_high_pp,adj_significant_0.05
+query_type: NL vs keyword,-17.97,-16.46,-17.75,-15.18,True
+device: mobile vs web,-14.69,-13.61,-15.11,-12.11,True
+device: desktop vs web,0.77,0.6,-1.49,2.69,False
+user_type: faculty vs undergraduate,10.75,5.25,2.96,7.54,True
+user_type: grad vs undergraduate,5.87,2.85,1.24,4.45,True
+user_type: industry vs undergraduate,4.3,-0.38,-2.75,2.0,False
+top1_relevance: +0.10,,2.03,1.6,2.46,True

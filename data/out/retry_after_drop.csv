@@ -1,0 +1,4 @@
+﻿step,step_label,dropped_sessions,dropped_with_retry,retry_share_pct
+2→3,获得结果→浏览结果,685,23,3.36
+3→4,浏览结果→打开文献,8957,1437,16.04
+4→5,打开文献→有效动作,4689,842,17.96

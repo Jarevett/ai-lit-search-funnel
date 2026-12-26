@@ -1,0 +1,5 @@
+﻿bucket_no,relevance_bucket,sessions_browsed,avg_top1_relevance,sessions_opened,open_rate_pct
+1,Q1 相关性最低 25%,5583,0.388,3088,55.31
+2,Q2,5576,0.529,3284,58.9
+3,Q3,5597,0.628,3463,61.87
+4,Q4 相关性最高 25%,5589,0.771,3732,66.77

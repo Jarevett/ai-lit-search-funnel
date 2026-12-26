@@ -1,0 +1,69 @@
+{
+  "baseline_p1_pct": 60.58,
+  "alpha_two_sided": 0.05,
+  "power": 0.8,
+  "n_browse_sessions_28d": 22724,
+  "n_browse_users": 4631,
+  "avg_browse_sessions_per_user_28d": 4.91,
+  "avg_browse_sessions_per_user_14d": 2.45,
+  "icc_user": 0.0355,
+  "deff": 1.052,
+  "daily_browse_sessions": 811.6,
+  "run_days": 14,
+  "sessions_per_group_14d": 5681,
+  "effective_sessions_per_group_14d": 5402,
+  "mde_14d_100pct_traffic_pp": 2.62,
+  "mde_14d_50pct_traffic_pp": 3.69,
+  "table": [
+    {
+      "mde_abs_pp": 1.5,
+      "p1_pct": 60.58,
+      "p2_pct": 62.08,
+      "mde_rel_pct": 2.5,
+      "n_per_group_raw": 16545,
+      "n_sessions_per_group": 17399,
+      "n_users_per_group": 7092,
+      "days_needed_at_100pct_traffic": 42.9
+    },
+    {
+      "mde_abs_pp": 2.0,
+      "p1_pct": 60.58,
+      "p2_pct": 62.58,
+      "mde_rel_pct": 3.3,
+      "n_per_group_raw": 9284,
+      "n_sessions_per_group": 9763,
+      "n_users_per_group": 3980,
+      "days_needed_at_100pct_traffic": 24.1
+    },
+    {
+      "mde_abs_pp": 2.5,
+      "p1_pct": 60.58,
+      "p2_pct": 63.08,
+      "mde_rel_pct": 4.1,
+      "n_per_group_raw": 5927,
+      "n_sessions_per_group": 6232,
+      "n_users_per_group": 2541,
+      "days_needed_at_100pct_traffic": 15.4
+    },
+    {
+      "mde_abs_pp": 3.0,
+      "p1_pct": 60.58,
+      "p2_pct": 63.58,
+      "mde_rel_pct": 5.0,
+      "n_per_group_raw": 4105,
+      "n_sessions_per_group": 4317,
+      "n_users_per_group": 1760,
+      "days_needed_at_100pct_traffic": 10.6
+    },
+    {
+      "mde_abs_pp": 4.0,
+      "p1_pct": 60.58,
+      "p2_pct": 64.58,
+      "mde_rel_pct": 6.6,
+      "n_per_group_raw": 2297,
+      "n_sessions_per_group": 2415,
+      "n_users_per_group": 985,
+      "days_needed_at_100pct_traffic": 6.0
+    }
+  ]
+}
