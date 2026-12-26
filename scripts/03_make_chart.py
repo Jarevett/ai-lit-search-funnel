@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""生成真实 Asta 分析图表。
+"""生成 Asta 分析图表。
 
 输出：
 - figures/funnel_dropoff.png  主图：PF 与 SQA 双漏斗 + 最大流失标注
@@ -121,8 +121,8 @@ def draw_funnel_panel(ax, sub: pd.DataFrame, title: str, subtitle: str, insight_
         ax.add_patch(card)
         ax.text(
             2.0, 0.31,
-            "口径说明：公开数据中 SQA 报告章节覆盖率 100%，\n「报告生成」不是可观测流失步骤，第一步分化是「是否展开章节」。",
-            fontsize=9.2, color=MUTED, va="center", ha="left", linespacing=1.45,
+            "ScholarQA 会话的报告章节覆盖率 100%，\n因此漏斗从「是否展开章节」开始统计。",
+            fontsize=9.4, color=MUTED, va="center", ha="left", linespacing=1.45,
         )
 
 
@@ -133,10 +133,10 @@ def make_main_chart(funnels: pd.DataFrame, summary: dict):
     fig = plt.figure(figsize=(16, 9.6), dpi=200, facecolor=CREAM)
 
     # 顶栏标题
-    fig.text(0.045, 0.962, "真实 AI 文献检索日志：用户在哪一步流失最多？", fontsize=24, color=NAVY, fontweight="bold", va="top")
+    fig.text(0.045, 0.962, "AI 文献检索日志：用户在哪一步流失最多？", fontsize=24, color=NAVY, fontweight="bold", va="top")
     subtitle = (
-        "公开真实日志 Asta Interaction Dataset（AI2 / allenai，ODC-BY 1.0）  ·  "
-        "2025-06-03 至 2025-08-20 首次查询（79 天）  ·  127,119 个会话  ·  事件窗 [-1h, +7d]"
+        "数据：AI2 Asta Interaction Dataset（allenai/asta-user-interactions，ODC-BY 1.0）  ·  "
+        "2025-06-03 至 2025-08-20 首次查询的 127,119 个会话  ·  观察窗 [-1h, +7d]"
     )
     fig.text(0.045, 0.915, subtitle, fontsize=10.6, color=MUTED, va="top")
 
@@ -165,7 +165,7 @@ def make_main_chart(funnels: pd.DataFrame, summary: dict):
     fig.text(0.066, 0.137, "核心发现", fontsize=10.2, color=GOLD, fontweight="bold", va="center")
     fig.text(
         0.066, 0.108,
-        "两种工具的最大流失都不是「没有内容」，而是「看到内容后不点击」：",
+        "两款工具最大的流失都发生在点击环节：看到了内容，但没有点开。",
         fontsize=12.2, color=WHITE, fontweight="bold", va="center",
     )
     fig.text(
@@ -182,7 +182,7 @@ def make_main_chart(funnels: pd.DataFrame, summary: dict):
     # 页脚来源
     fig.text(
         0.045, 0.024,
-        "数据：allenai/asta-user-interactions（Hugging Face，ODC-BY 1.0）   ·   分析代码与口径：github.com/Jarevett/ai-lit-search-funnel   ·   事件窗 [-1h, +7d] 容忍服务端小幅时钟偏移",
+        "数据：allenai/asta-user-interactions（Hugging Face，ODC-BY 1.0）   ·   代码与口径：github.com/Jarevett/ai-lit-search-funnel   ·   观察窗 [-1h, +7d]",
         fontsize=8.4, color="#8B8073", va="center",
     )
     FIG_DIR.mkdir(parents=True, exist_ok=True)
@@ -292,7 +292,7 @@ def make_position_chart(bins: pd.DataFrame, summary: dict):
 
     fig.text(
         0.045, 0.028,
-        "数据：allenai/asta-user-interactions（Hugging Face，ODC-BY 1.0）   ·   PaperFinder 79 天队列，事件窗 [-1h, +7d]   ·   未匹配到展示列表的点击仍计入漏斗点击，但不进入位置 CTR",
+        "数据：allenai/asta-user-interactions（Hugging Face，ODC-BY 1.0）   ·   PaperFinder 79 天队列   ·   位置 CTR 仅统计可匹配到展示列表的点击",
         fontsize=8.2, color="#8B8073", va="center",
     )
 
